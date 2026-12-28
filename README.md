@@ -156,3 +156,13 @@ Apr 19 12:50:52 relaymail1 postfix/smtp[7570]: 69FFFC00B6: to=<xxxxxxx@example.j
 - このプラグインは `postfix/smtp` のログ行のみを解析します。他のプロセス（`postfix/smtpd` など）のログは無視されます。
 - ログファイルの読み込み位置は `mackerel-agent` のプラグインワークディレクトリ内に保存され、次回実行時に続きから解析します。
 - ログファイルへのアクセス権限が必要です。mackerel-agentの実行ユーザーに読み取り権限があるか確認してください。
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-postfix-log_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-postfix-log
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.

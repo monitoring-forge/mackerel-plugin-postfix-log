@@ -17,6 +17,6 @@ require (
 require (
 	github.com/avast/retry-go/v4 v4.7.0 // indirect
 	github.com/mackerelio/golib v1.2.2
-	github.com/montanaflynn/stats v0.16.0
+	github.com/montanaflynn/stats v0.16.2
 	golang.org/x/sys v0.51.0 // indirect
 )

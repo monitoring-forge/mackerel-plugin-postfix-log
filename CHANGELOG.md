@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-postfix-log/compare/v0.0.14...v0.0.15) - 2027-01-02
+
+- go: bump github.com/montanaflynn/stats from 0.16.0 to 0.16.2 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-postfix-log/pull/64
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-postfix-log/pull/66
+
 ## [v0.0.14](https://github.com/monitoring-forge/mackerel-plugin-postfix-log/compare/v0.0.13...v0.0.14) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.3 to 1.21.4 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-postfix-log/pull/47
